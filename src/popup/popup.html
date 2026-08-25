@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>YouTube Focus settings</title>
+    <link rel="stylesheet" href="popup.css">
+  </head>
+  <body>
+    <main>
+      <header>
+        <div>
+          <p class="eyebrow">YouTube Focus</p>
+          <h1>Choose what you watch.</h1>
+        </div>
+        <label class="switch">
+          <span class="sr-only">Enable YouTube Focus</span>
+          <input id="enabled" type="checkbox">
+          <span class="slider" aria-hidden="true"></span>
+        </label>
+      </header>
+
+      <section class="setting-row">
+        <div>
+          <label for="show-comments">Show video comments</label>
+          <p class="hint">Comments are hidden by default.</p>
+        </div>
+        <label class="switch">
+          <span class="sr-only">Show video comments</span>
+          <input id="show-comments" type="checkbox">
+          <span class="slider" aria-hidden="true"></span>
+        </label>
+      </section>
+
+      <form id="settings-form">
+        <label for="result-limit">Maximum search results</label>
+        <div class="field-row">
+          <input
+            id="result-limit"
+            name="resultLimit"
+            type="number"
+            min="1"
+            max="50"
+            step="1"
+            required
+          >
+          <button type="submit">Save</button>
+        </div>
+        <p class="hint">Choose between 1 and 50 videos. The default is 10.</p>
+      </form>
+
+      <p id="status" role="status" aria-live="polite"></p>
+    </main>
+    <script src="popup.js"></script>
+  </body>
+</html>
