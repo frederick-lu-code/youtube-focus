@@ -1,0 +1,83 @@
+/*
+ * Route attributes are applied before YouTube renders so blocked feeds do not
+ * flash on screen. Every rule is gated by the enabled flag for instant opt-out.
+ */
+html[data-youtube-focus-enabled="true"] .yt-focus-hidden {
+  display: none !important;
+}
+
+html[data-youtube-focus-enabled="true"] ytd-mini-guide-renderer,
+html[data-youtube-focus-enabled="true"] tp-yt-app-drawer,
+html[data-youtube-focus-enabled="true"] ytd-guide-renderer {
+  display: none !important;
+}
+
+html[data-youtube-focus-enabled="true"] ytd-page-manager {
+  margin-left: 0 !important;
+}
+
+/* Home is reduced to the search box in YouTube's masthead. */
+html[data-youtube-focus-enabled="true"][data-youtube-focus-page="home"] ytd-browse,
+html[data-youtube-focus-enabled="true"][data-youtube-focus-page="home"] #guide-button,
+html[data-youtube-focus-enabled="true"][data-youtube-focus-page="home"] #masthead-container #start,
+html[data-youtube-focus-enabled="true"][data-youtube-focus-page="home"] #masthead-container #end,
+html[data-youtube-focus-enabled="true"][data-youtube-focus-page="home"] #voice-search-button {
+  display: none !important;
+}
+
+html[data-youtube-focus-enabled="true"][data-youtube-focus-page="home"] #masthead-container #center {
+  flex: 1 1 auto !important;
+  max-width: 760px !important;
+  margin: 0 auto !important;
+}
+
+/* Search keeps only real video results selected by content.js. */
+html[data-youtube-focus-enabled="true"][data-youtube-focus-page="search"] ytd-reel-shelf-renderer,
+html[data-youtube-focus-enabled="true"][data-youtube-focus-page="search"] ytd-shorts-lockup-view-model,
+html[data-youtube-focus-enabled="true"][data-youtube-focus-page="search"] ytd-channel-renderer,
+html[data-youtube-focus-enabled="true"][data-youtube-focus-page="search"] ytd-playlist-renderer,
+html[data-youtube-focus-enabled="true"][data-youtube-focus-page="search"] ytd-radio-renderer,
+html[data-youtube-focus-enabled="true"][data-youtube-focus-page="search"] ytd-search-pyv-renderer,
+html[data-youtube-focus-enabled="true"][data-youtube-focus-page="search"] ytd-ad-slot-renderer,
+html[data-youtube-focus-enabled="true"][data-youtube-focus-page="search"] ytd-promoted-sparkles-web-renderer,
+html[data-youtube-focus-enabled="true"][data-youtube-focus-page="search"] ytd-horizontal-card-list-renderer,
+html[data-youtube-focus-enabled="true"][data-youtube-focus-page="search"] ytd-exploratory-results-renderer,
+html[data-youtube-focus-enabled="true"][data-youtube-focus-page="search"] ytd-search-header-renderer #chip-bar,
+html[data-youtube-focus-enabled="true"][data-youtube-focus-page="search"] ytd-search-header-renderer yt-chip-cloud-renderer,
+html[data-youtube-focus-enabled="true"][data-youtube-focus-page="search"] ytd-feed-filter-chip-bar-renderer,
+html[data-youtube-focus-enabled="true"][data-youtube-focus-page="search"] ytd-continuation-item-renderer {
+  display: none !important;
+}
+
+/* Watch pages retain the chosen video but remove every onward path. */
+html[data-youtube-focus-enabled="true"][data-youtube-focus-page="watch"] #secondary,
+html[data-youtube-focus-enabled="true"][data-youtube-focus-page="watch"] #related,
+html[data-youtube-focus-enabled="true"][data-youtube-focus-page="watch"] ytd-watch-next-secondary-results-renderer,
+html[data-youtube-focus-enabled="true"][data-youtube-focus-page="watch"] ytd-playlist-panel-renderer,
+html[data-youtube-focus-enabled="true"][data-youtube-focus-page="watch"] ytd-reel-shelf-renderer,
+html[data-youtube-focus-enabled="true"][data-youtube-focus-page="watch"] ytd-rich-grid-renderer,
+html[data-youtube-focus-enabled="true"][data-youtube-focus-page="watch"] .ytp-ce-element,
+html[data-youtube-focus-enabled="true"][data-youtube-focus-page="watch"] .ytp-endscreen-content,
+html[data-youtube-focus-enabled="true"][data-youtube-focus-page="watch"] .videowall-endscreen,
+html[data-youtube-focus-enabled="true"][data-youtube-focus-page="watch"] .ytp-autonav-endscreen-upnext-container,
+html[data-youtube-focus-enabled="true"][data-youtube-focus-page="watch"] .ytp-autonav-toggle-button-container,
+html[data-youtube-focus-enabled="true"][data-youtube-focus-page="watch"] .ytp-upnext {
+  display: none !important;
+}
+
+html[data-youtube-focus-enabled="true"][data-youtube-focus-page="watch"] #primary {
+  max-width: 1280px !important;
+  margin: 0 auto !important;
+}
+
+/* Comments are opt-in from the extension popup. */
+html[data-youtube-focus-enabled="true"][data-youtube-focus-page="watch"][data-youtube-focus-comments="false"] ytd-comments,
+html[data-youtube-focus-enabled="true"][data-youtube-focus-page="watch"][data-youtube-focus-comments="false"] #comments {
+  display: none !important;
+}
+
+/* Fail closed while a blocked route is being returned to Home. */
+html[data-youtube-focus-enabled="true"][data-youtube-focus-page="blocked"] ytd-page-manager,
+html[data-youtube-focus-enabled="true"][data-youtube-focus-page="shorts"] ytd-page-manager {
+  visibility: hidden !important;
+}
