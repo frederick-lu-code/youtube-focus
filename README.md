@@ -37,8 +37,9 @@ button, then pin YouTube Focus.
 
 Packaging, listing copy, and the required store images are in `store/`.
 The uploadable ZIP is `dist/youtube-focus.zip`. Follow
-[store/PUBLISH.md](store/PUBLISH.md) to create a developer account, host the
-privacy policy, and submit the listing.
+[store/PUBLISH.md](store/PUBLISH.md) to create a developer account and submit
+the listing. The public privacy policy is at
+https://frederick-lu-code.github.io/youtube-focus/.
 
 ## How it works
 

@@ -14,13 +14,11 @@ New publisher accounts are limited to a small number of listed items until Googl
 
 ## 2. Host the privacy policy
 
-The dashboard needs a **public URL**, not a local file.
+The public privacy policy is already hosted at:
 
-Easiest options:
+https://frederick-lu-code.github.io/youtube-focus/
 
-- Push this repo to GitHub and use  
-  `https://github.com/<your-username>/youtube-focus/blob/main/PRIVACY.md`
-- Or publish `PRIVACY.md` as a Google Doc: File → Share → Publish to web, then paste that URL.
+Paste that URL into the Chrome Web Store Privacy tab.
 
 ## 3. Reload and capture real screenshots (recommended)
 

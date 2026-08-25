@@ -42,7 +42,8 @@ Help people watch specific YouTube videos without recommendation feeds, Shorts, 
 
 ## Privacy tab
 
-**Remote code:** No, I am not using remote code.
+**Privacy policy URL:**
+https://frederick-lu-code.github.io/youtube-focus/
 
 **User data:**
 Check only “User activity” / settings if the form requires a category for stored preferences. Otherwise declare that the extension stores extension settings only and does not collect personally identifiable information.
